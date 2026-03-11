@@ -1,7 +1,11 @@
-Funcionalidades do sistema PetHotel
+Artefatos do projeto PetHotel
 
-- Cadastro de usuários
-- Cadastro de pets
-- Reserva de hospedagem
-- Consulta de disponibilidade
-- Notificação para o dono do pet
+Cadastro de usuários
+
+Cadastro de pets
+
+Reserva de hospedagem
+
+Consulta de disponibilidade
+
+Notificação para o dono do pet
