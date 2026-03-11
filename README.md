@@ -20,10 +20,10 @@ Este projeto foi desenvolvido como atividade prática para demonstrar o uso de c
 
 🗂️ Estrutura do projeto
 PetHotel-App
-│
-├── README.md
-├── requisitos.txt
-└── nova_funcionalidade.py
+
+README.md
+requisitos.txt
+nova_funcionalidade.py
 💻 Tecnologias utilizadas
 
 Git
